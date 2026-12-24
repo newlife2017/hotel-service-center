@@ -2,6 +2,8 @@
 
 从[手边酒店](https://www.shoubianjiudian.com/)多商户版的住客服务页抽出三套前端模板。一个组件接同一份行程和服务记录，换样式时保留刚提交的送物申请。示例用本地数据，下载后直接试。
 
+[在线试用三套模板](https://www.shoubianjiudian.com/tool/hotel-service-center/)
+
 <img src="cool.png" width="32%" alt="冷灰圆角"> <img src="soft.png" width="32%" alt="雅灰紧凑"> <img src="warm.png" width="32%" alt="暖白细框">
 
 ## 跑一遍
