@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "酒店服务中心三套模板",
+        "navigationBarBackgroundColor": "#24346d",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ]
+}
